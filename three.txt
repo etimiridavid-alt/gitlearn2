@@ -1,1 +1,2 @@
 this is a 3rd file that im making 
+second change on the text file to make sure i can understanding the changes i am making 
